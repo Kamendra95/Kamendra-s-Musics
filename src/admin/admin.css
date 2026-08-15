@@ -1,0 +1,144 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  .admin-shell,
+  .admin-shell *,
+  .admin-shell *::before,
+  .admin-shell *::after {
+    box-sizing: border-box;
+  }
+  .admin-shell h1,
+  .admin-shell h2,
+  .admin-shell h3,
+  .admin-shell h4,
+  .admin-shell h5,
+  .admin-shell h6 {
+    font-size: inherit;
+    font-weight: inherit;
+    margin: 0;
+  }
+  .admin-shell p {
+    margin: 0;
+  }
+  .admin-shell button {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: none;
+    padding: 0;
+  }
+  .admin-shell img {
+    max-width: 100%;
+  }
+  .admin-shell ul,
+  .admin-shell ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .admin-shell input,
+  .admin-shell select,
+  .admin-shell textarea {
+    font: inherit;
+    color: inherit;
+    margin: 0;
+  }
+  .admin-shell input[type='number']::-webkit-outer-spin-button,
+  .admin-shell input[type='number']::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+  }
+  .admin-shell input[type='number'] {
+    -moz-appearance: textfield;
+  }
+  .admin-shell a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+@layer components {
+  .admin-input {
+    @apply w-full rounded-lg border border-admin-border bg-admin-panel2 px-3 py-2 text-sm text-admin-text outline-none transition placeholder:text-admin-muted/60 focus:border-admin-accent focus:ring-2 focus:ring-admin-accent/30;
+  }
+  .admin-label {
+    @apply mb-1.5 block text-xs font-semibold uppercase tracking-wide text-admin-muted;
+  }
+  .admin-btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .admin-btn-primary {
+    @apply admin-btn bg-gradient-to-r from-admin-accent to-admin-accent2 text-white hover:opacity-90;
+  }
+  .admin-btn-secondary {
+    @apply admin-btn border border-admin-border bg-admin-panel2 text-admin-text hover:bg-admin-border;
+  }
+  .admin-btn-danger {
+    @apply admin-btn bg-red-500/90 text-white hover:bg-red-500;
+  }
+  .admin-btn-ghost {
+    @apply admin-btn text-admin-muted hover:text-admin-text hover:bg-admin-panel2;
+  }
+  .admin-card {
+    @apply rounded-xl border border-admin-border bg-admin-panel p-5;
+  }
+  .admin-table {
+    @apply w-full text-left text-sm;
+  }
+  .admin-table th {
+    @apply px-4 py-3 text-xs font-semibold uppercase tracking-wide text-admin-muted;
+  }
+  .admin-table td {
+    @apply px-4 py-3 border-t border-admin-border;
+  }
+  .admin-table tbody tr {
+    @apply transition hover:bg-admin-panel2/60;
+  }
+  .admin-badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold;
+  }
+}
+
+.admin-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.admin-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.admin-scrollbar::-webkit-scrollbar-thumb {
+  background: #2a3347;
+  border-radius: 8px;
+}
+.admin-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #3a4568;
+}
+
+@keyframes admin-fade {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.admin-fade {
+  animation: admin-fade 0.25s ease-out;
+}
+
+@keyframes admin-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.admin-spinner {
+  width: 22px;
+  height: 22px;
+  border: 3px solid rgba(255, 255, 255, 0.2);
+  border-top-color: #ff2d2d;
+  border-radius: 50%;
+  animation: admin-spin 0.7s linear infinite;
+}

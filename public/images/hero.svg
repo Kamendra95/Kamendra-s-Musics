@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <radialGradient id="bg" cx="45%" cy="40%" r="80%">
+      <stop offset="0%" stop-color="#5c0a0a"/>
+      <stop offset="45%" stop-color="#220404"/>
+      <stop offset="80%" stop-color="#0a0101"/>
+      <stop offset="100%" stop-color="#000"/>
+    </radialGradient>
+    <linearGradient id="bars" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff2d2d"/>
+      <stop offset="100%" stop-color="#ff8a3d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <circle cx="1240" cy="400" r="330" fill="#000" opacity="0.6"/>
+  <circle cx="1240" cy="400" r="322" fill="none" stroke="#2a2a2a" stroke-width="2"/>
+  <circle cx="1240" cy="400" r="210" fill="none" stroke="#2a2a2a" stroke-width="2"/>
+  <circle cx="1240" cy="400" r="120" fill="#140202" stroke="#ff2d2d" stroke-width="6"/>
+  <circle cx="1240" cy="400" r="42" fill="#ff2d2d"/>
+  <g transform="translate(1240 400) scale(1.6) translate(-24 -29)" fill="#140202">
+    <path d="M0 0 a16 12 0 1 0 20 24 v-52 l26 8 v24 a16 12 0 1 0 20 24 v-58 l-66 -21 z"/>
+  </g>
+  <g fill="#ff5a3d" opacity="0.9">
+    <g transform="translate(240 260) rotate(-12) scale(1.4)"><path d="M0 0 a16 12 0 1 0 20 24 v-52 l26 8 v24 a16 12 0 1 0 20 24 v-58 l-66 -21 z"/></g>
+    <g transform="translate(430 430) rotate(8) scale(1.1)"><path d="M0 0 a16 12 0 1 0 20 24 v-52 l26 8 v24 a16 12 0 1 0 20 24 v-58 l-66 -21 z"/></g>
+    <g transform="translate(700 240) rotate(-6) scale(0.9)"><path d="M0 0 a16 12 0 1 0 20 24 v-52 l26 8 v24 a16 12 0 1 0 20 24 v-58 l-66 -21 z"/></g>
+  </g>
+  <g stroke="url(#bars)" stroke-width="18" stroke-linecap="round">
+    <path d="M180 640 V 800"/><path d="M250 570 V 800"/><path d="M320 600 V 800"/>
+    <path d="M390 520 V 800"/><path d="M460 640 V 800"/>
+  </g>
+  <g fill="#ff2d2d" opacity="0.7">
+    <circle cx="1050" cy="230" r="12"/>
+    <path d="M1050 230 h70 v12 h-70 z"/><path d="M1114 224 v14 h12 v-10 a8 8 0 1 1 -12 -4 z"/>
+    <circle cx="880" cy="700" r="10"/>
+    <path d="M880 700 h58 v10 h-58 z"/><path d="M932 695 v11 h10 v-8 a7 7 0 1 1 -10 -3 z"/>
+  </g>
+  <rect x="0" y="840" width="1600" height="160" fill="#050000"/>
+  <g stroke="#2a0505" stroke-width="2" opacity="0.7">
+    <path d="M0 890 Q 400 870 800 890 T 1600 890" fill="none"/>
+  </g>
+</svg>
